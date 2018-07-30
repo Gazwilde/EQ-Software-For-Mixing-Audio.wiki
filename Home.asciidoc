@@ -1,0 +1,4 @@
+Welcome to the EQ-Software-For-Mixing-Audio wiki!
+Welcome to the Personal-Hearing-EQ-Curve- wiki!
+
+This blog will show the steps taken in researching and developing the software to aide producers when mixing
