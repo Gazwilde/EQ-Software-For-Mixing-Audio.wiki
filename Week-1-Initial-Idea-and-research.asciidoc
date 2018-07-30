@@ -1,5 +1,7 @@
 
 How the ear works
+
+
 image::https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/Human-Ear-Diagram.jpg[Ear ]
 
 
