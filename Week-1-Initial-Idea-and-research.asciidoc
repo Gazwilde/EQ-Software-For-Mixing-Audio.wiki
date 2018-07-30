@@ -23,3 +23,4 @@ image::https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/aude
 
 ## References 
 https://www.hearinglink.org/your-hearing/about-hearing/how-the-ear-works/ Accessed on 30 July 2018 
+https://audeara.com Accessed on 30 July 2018 
