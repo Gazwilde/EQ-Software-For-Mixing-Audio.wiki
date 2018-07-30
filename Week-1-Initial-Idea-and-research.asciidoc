@@ -10,6 +10,7 @@ image::https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/Huma
 
 
 https://www.hearinglink.org/your-hearing/about-hearing/how-the-ear-works/
+
 Different types of hearing tests 
 1. Pure Tone testing 
 
