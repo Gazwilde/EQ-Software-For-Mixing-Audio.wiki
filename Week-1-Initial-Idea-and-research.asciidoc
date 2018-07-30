@@ -19,6 +19,7 @@ This test is perform with the use of headphones. The person being tested is plac
 ## Which one to use and why 
 
 ## Other software currently available
+image::https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/audeara%20headphones%20.png[headphones]
 
 ## References 
 https://www.hearinglink.org/your-hearing/about-hearing/how-the-ear-works/ Accessed on 30 July 2018 
