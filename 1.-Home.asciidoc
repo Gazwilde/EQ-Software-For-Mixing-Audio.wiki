@@ -1,4 +1,5 @@
 Welcome to the EQ-Software-For-Mixing-Audio wiki!
 Welcome to the Personal-Hearing-EQ-Curve- wiki!
 
-This blog will show the steps taken in researching and developing the software to aide producers when mixing
+
+One most important tools available to the Mix Engineer is their ears(need ref?). When mixing audio, mix engineers have to listen to and analyse a wide array of frequencies. Having hearing loss at any point across this spectrum could result in the mix engineer making choices that adversely affect the quality of the record, resulting in mixes that don't translate well across different forms of playback.  This research aims to test the hearing of a number of volunteers to assess their hearing. The results from these tests will then be used to develop software to enhance any deficiencies in their hearing, helping the mix engineer to create consistent mixes on different methods of playback systems.
