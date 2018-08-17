@@ -26,6 +26,15 @@ This test is perform with the use of headphones. The person being tested is plac
 ## Other software currently available
 image::https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/audeara%20headphones%20.png[headphones]
 
+
+Audeara Headphones 
+ Dr James Fielding designed Audeara headphones.  A kickstarter project was launched at the beginning of 2017, receiving 1504 backers,  pledging  a total of AU$466,305.  Using an app on your phone, connected to the headphones via bluetooth, the user performs a hearing test.  The results from this  test creates  a listening profile that adjusts the sound to each ear. 
+
+Nura Headphones 
+
+Nura headphones are also a kickstarter project. Launched  May 2016 it has 7730 backers and raised $1,803,988. The headphones aim to deliver the same results as the Audeara headphones, but instead of the user performing hearing test via an app, it conducts the tests automatically. 
+
+
 ## References 
 
 Hear It (2018) The ear - a magnificent organ [online] [Accessed on the 15th August 2018] Available at https://www.hear-it.org/The-outer-ear: 
