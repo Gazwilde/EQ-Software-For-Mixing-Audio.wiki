@@ -35,6 +35,9 @@ Free Hearing http://www.freehearingtestsoftware.com
 image::https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/Screen%20Shot%202018-09-27%20at%2020.08.23.png[Free Hearing ]
 
 
+image::https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/Screen%20Shot%202018-09-27%20at%2020.43.47.png[Amplivox]
+
+
 ## Which one to use and why 
 
 After researching the functions and price of the software and hardware, it was decided that at this stage of research the Free Hearing Test software would be used. The software allows for different frequencies to be tested. It also gives the test results in a XLS required to build the software.  
