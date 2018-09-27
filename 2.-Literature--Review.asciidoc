@@ -21,6 +21,10 @@ https://www.hearinglink.org/your-hearing/about-hearing/how-the-ear-works/
 
 This test is perform with the use of headphones. The person being tested is placed in a quite room or chamber. Test tones at different frequencies are played through one side of the headphones at a time. When the person being tested hears a tone they either press a button connected to the software, or raise their hand to let the operator know when they have heard a tone.  
 
+some companies offering different software for Pure Tone Testing 
+
+https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/Screen%20Shot%202018-09-27%20at%2020.09.07.png
+
 ## Which one to use and why 
 
 ## Other software currently available
