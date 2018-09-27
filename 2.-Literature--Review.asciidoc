@@ -23,7 +23,6 @@ This test is perform with the use of headphones. The person being tested is plac
 
 some companies offering different software for Pure Tone Testing 
 
-https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/Screen%20Shot%202018-09-27%20at%2020.09.07.png
 
 ## Which one to use and why 
 
