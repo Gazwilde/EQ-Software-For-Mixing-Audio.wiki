@@ -26,6 +26,9 @@ some companies offering different software for Pure Tone Testing
 image::https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/Screen%20Shot%202018-09-27%20at%2020.09.07.png[Hear It]
 
 
+image::https://github.com/Gazwilde/EQ-Software-For-Mixing-Audio/blob/master/Screen%20Shot%202018-09-27%20at%2020.08.23.png[Free Hearing ]
+
+
 ## Which one to use and why 
 
 ## Other software currently available
